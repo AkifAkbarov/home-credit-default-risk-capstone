@@ -164,9 +164,7 @@ Main Python libraries used:
 
 ## AI Usage Disclosure
 
-AI tools (Google Gemini) were used to assist with Python code structuring, debugging, memory optimisation, and documentation formatting.
-
-All analytical decisions, leakage prevention rules, financial assumptions, and result validations were executed and verified independently by the author in accordance with the Business Data Analytics Project handbook.
+Generative AI tools (Google Gemini) were used to assist with Python code structuring, debugging, memory optimisation, and initial drafting and formatting of repository documentation. All analytical decisions, leakage prevention rules, financial assumptions, and final text were reviewed, rewritten, and verified independently by the author in accordance with the Business Data Analytics Project handbook.
 
 ---
 
